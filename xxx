@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Naked Nana Pictures Generator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            background: #191919;
+            color: #fff;
+            font-family: 'Arial Rounded MT Bold', Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: #FFD700;
+            text-shadow: 2px 2px 8px #222;
+        }
+        .btn-container {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            width: 100%;
+            max-width: 400px;
+        }
+        button {
+            width: 100%;
+            padding: 1.25rem;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            background: linear-gradient(90deg, #ff69b4, #ffb347);
+            color: #191919;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.15s;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.12);
+        }
+        button:hover {
+            background: linear-gradient(90deg, #ffb347, #ff69b4);
+            transform: scale(1.04);
+        }
+        @media (max-width: 500px) {
+            h1 {
+                font-size: 1.4rem;
+            }
+            button {
+                font-size: 1rem;
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Naked Nana Pictures Generator</h1>
+    <div class="btn-container">
+        <button onclick="rickroll()">Nana's foot job video (full)</button>
+        <button onclick="rickroll()">Nana's huge gyat twerking</button>
+        <button onclick="rickroll()">Generate a random picture of Nana's fingering herself</button>
+    </div>
+    <script>
+        function rickroll() {
+            window.location.href = "https://www.youtube.com/watch?v=dQw4w9WgXcQ";
+        }
+    </script>
+</body>
+</html>
